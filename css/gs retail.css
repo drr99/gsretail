@@ -1,0 +1,173 @@
+/* ---------------color---------------- */
+.blue{color: #0172be;}
+/* ---------------main---------------- */
+#main{
+    width: 100%;
+    margin-top: 44px;
+    margin-bottom: 70px;
+}
+#wrap{
+    width: 958px;
+    height: 449px;
+    margin: 0 auto;
+    /* background: yellow; */
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+}
+.member_content, .youtube_content{
+    width: 226px;
+    /* height: 319px; */
+}
+.service_content{
+    width: 466px;
+    /* height: 319px; */
+    /* background: #ff4d4d; */
+}
+.service_box{
+    width: 464px;
+    height: 275px;
+    /* background: yellow; */
+    display: flex;
+    flex-wrap: wrap;
+}
+.ser_box{
+    width: 50%;
+    height: 50%;
+    border: 1px solid #dfdfdf;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+.ser_box:nth-child(1), .ser_box:nth-child(2){
+    border-bottom: 0;
+}
+.ser_box:nth-child(1), .ser_box:nth-child(3){
+    border-right: 0;
+}
+.content01, .content02, .content03, .content04{
+    width: 201px;
+    /* height: 57px; */
+    gap: 15px;
+    display: flex;
+    align-items: center;
+}
+.point_box{
+    width: 226px;
+    height: 110px;
+    background: #00a6a6;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 23px;
+    cursor: pointer;
+}
+.gs_point{
+    margin-bottom: 3%;
+}
+.gs_point p{
+    font-size: 12px;
+}
+.notice_box{
+    width: 712px;
+    height: 108px;
+    border: 1px solid #dfdfdf;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center
+}
+.notice{
+    display: flex;
+    background: url(../img/plus.jpg) no-repeat right;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+}
+.notice a{
+    padding-right: 20px;
+}
+.notice_text{
+    display: flex;
+    flex-direction: column;
+}
+.notice_text a{
+    display: flex;
+    justify-content: space-between;
+}
+
+/* ----------------detail--------------------- */
+.title{
+    /* width: 226px; */
+    height: 44px;
+    display: flex;
+    font-size: 20px;
+    font-weight: 500
+}
+.title p{
+    margin-right: 6px;
+}
+
+.gray_box{
+    height: 275px;
+    box-sizing: border-box;
+    border: 1px solid #dfdfdf;
+    background: #f0f0f0;   
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+.member_content .gray_box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.youtube_content .gray_box{
+    display: flex;
+    flex-direction: column;
+
+}
+.sweet{
+    cursor: pointer;
+}
+.youtube_icon{
+    display: flex;
+    /* background: yellow; */
+    align-items: center;
+    gap: 10px;
+}
+.youtube_icon img{
+    width: 42px;
+    height: 42px;
+}
+.youtube_text{
+    margin: 15px 0 -2px 0;
+}
+/* ---------------font---------------- */
+.text_black{
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: -1px;
+}                                           
+.text_gray{
+    line-height: 17px;
+    font-size: 13px;
+    color: gray;
+    display: flex;
+    gap: 5px;
+    letter-spacing: -0.5px;
+}
+.text_plus{
+    font-size: 14px;
+    color: rgb(92, 92, 92);
+    font-weight: 500;
+}
+.text_youtube{
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    line-height: 19px;
+}   
